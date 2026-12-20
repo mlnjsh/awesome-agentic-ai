@@ -82,6 +82,7 @@ Agentic AI refers to AI systems that can autonomously plan, reason, use tools, a
 - [FAISS](https://github.com/facebookresearch/faiss) - Efficient similarity search library by Meta.
 - [RAGFlow](https://github.com/infiniflow/ragflow) - RAG engine with deep document understanding.
 - [Cognee](https://github.com/topoteretes/cognee) - Memory management using knowledge graphs.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Planning and Reasoning
 
